@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 196" width="1000" height="196" role="img" aria-labelledby="title">
+  <title id="title">书籍与教程源码</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#89b1be" opacity=".3"/>
+    </pattern>
+    <g id="star" fill="#f7d294">
+      <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10"/>
+    </g>
+  </defs>
+  <rect width="1000" height="196" rx="16" fill="#11293b"/>
+  <rect x="480" y="10" width="504" height="176" fill="url(#grid)"/>
+  <g transform="translate(52 0)">
+    <path d="M0 52h32" stroke="#6cddc3" stroke-width="4"/>
+    <text x="46" y="58" fill="#88e5cf" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="bold" letter-spacing="3">SOURCE CODE LIBRARY</text>
+    <text y="139" fill="#fff7e7" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="bold" font-size="60" letter-spacing="3">书籍与教程源码</text>
+  </g>
+  <g stroke="#11293b" stroke-width="3" stroke-linejoin="round">
+    <rect x="601" y="64" width="39" height="99" rx="5" fill="#f1aa83"/>
+    <path d="M609 76v75m21-75v75" opacity=".5"/>
+    <rect x="640" y="34" width="56" height="129" rx="5" fill="#76d9c1"/>
+    <path d="M641 48h54m-54 99h54m-54 6h54"/>
+    <path d="m660 86-10 9 10 9m16-18 10 9-10 9m-4-14-8 28" fill="none"/>
+    <rect x="696" y="53" width="29" height="110" rx="4" fill="#f8deaa"/>
+    <path d="M698 66h25m-25 6h25m-25 75h25"/>
+    <g transform="translate(23 -4) rotate(-13 772 163)">
+      <rect x="731" y="42" width="41" height="121" rx="4" fill="#9bb9f4"/>
+      <path d="M732 55h39m-39 94h39"/>
+      <circle cx="751" cy="71" r="5" fill="#f5ebdc"/>
+    </g>
+    <path d="M927 131H811a16 16 0 0 0 0 32h116" fill="#fff4dc" stroke="#69c7b2" stroke-width="6"/>
+    <path d="M911 98H812a15 15 0 0 0 0 30h99" fill="#fff4dc" stroke="#ef9977" stroke-width="6"/>
+    <path d="M816 107h94m-94 10h94m-100 24h114m-114 10h114" opacity=".18" stroke-width="2"/>
+    <path d="M861 110h18v35l-9-7-9 7z" fill="#ed865f" stroke="none"/>
+  </g>
+  <path d="M565 166h393" stroke="#9cb5be" stroke-width="3" stroke-linecap="round"/>
+  <use href="#star" x="830" y="49"/>
+  <use href="#star" transform="translate(861 69) scale(.55)"/>
+  <use href="#star" transform="translate(563 104) scale(.65)"/>
+</svg>
